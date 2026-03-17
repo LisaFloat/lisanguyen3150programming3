@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #efefef;
+  color: #222;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 2px solid #d89a63;
+  background-color: #f7f7f7;
+}
+
+.title-box,
+.subtitle-box {
+  border: 2px solid #d89a63;
+  padding: 20px;
+  margin-bottom: 18px;
+  text-align: center;
+  background-color: #fafafa;
+}
+
+.title-box h1,
+.subtitle-box h2 {
+  margin: 0;
+  font-weight: normal;
+}
+
+.zoo-layout {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 10px 0 20px;
+}
+
+.animal-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 280px;
+}
+
+.result-box {
+  width: 230px;
+  min-height: 340px;
+  border: 2px solid #d89a63;
+  background-color: #ffffff;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.animal-image {
+  width: 160px;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.hide-btn {
+  width: 100%;
+  margin-top: 14px;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #507aa0;
+  background-color: #69a2d5;
+  color: white;
+  cursor: pointer;
+}
+
+.reveal-btn {
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  border: 2px solid #d89a63;
+  background-color: #f6f0a8;
+  color: #111;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.reveal-btn.active {
+  background-color: #8fd14f;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.bottom-row {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.reset-btn {
+  padding: 12px 20px;
+  font-size: 1rem;
+  border: 2px solid #d89a63;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+#counterText {
+  margin: 0;
+  border: 2px solid #d89a63;
+  background-color: #ffffff;
+}
+
+@media (max-width: 950px) {
+  .bottom-row {
+    justify-content: center;
+  }
+}

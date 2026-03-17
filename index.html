@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Reveal What's that Animal UI</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="title-box">
+      <h1>Welcome to the Interactive Reveal What’s that Animal UI</h1>
+    </header>
+
+    <section class="subtitle-box">
+      <h2>Click on the buttons below to reveal the animal images</h2>
+    </section>
+
+    <section class="zoo-layout">
+      <!-- Cat -->
+      <div class="animal-column">
+        <div class="result-box" id="catBox">
+          <img src="images/tabby-cat.jpg" alt="A tabby cat sitting outdoors" class="animal-image" id="catImage" />
+          <button class="hide-btn" id="hideCatBtn">Hide Result</button>
+        </div>
+        <button class="reveal-btn" id="showCatBtn">Reveal a CAT</button>
+      </div>
+
+      <!-- Dog -->
+      <div class="animal-column">
+        <div class="result-box" id="dogBox">
+          <img src="images/dog.jpg" alt="A golden puppy sitting on a beach" class="animal-image" id="dogImage" />
+          <button class="hide-btn" id="hideDogBtn">Hide Result</button>
+        </div>
+        <button class="reveal-btn" id="showDogBtn">Reveal a DOG</button>
+      </div>
+
+      <!-- Cow -->
+      <div class="animal-column">
+        <div class="result-box" id="cowBox">
+          <img src="images/cow.jpg" alt="A shaggy cow standing in a grassy field" class="animal-image" id="cowImage" />
+          <button class="hide-btn" id="hideCowBtn">Hide Result</button>
+        </div>
+        <button class="reveal-btn" id="showCowBtn">Reveal a COW</button>
+      </div>
+    </section>
+
+    <section class="bottom-row">
+      <button class="reset-btn" id="resetZooBtn">Reset Zoo</button>
+      <h3 id="counterText">Animals on screen: 0</h3>
+    </section>
+  </main>
+</body>
+</html>
